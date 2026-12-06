@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보 처리방침 | 지진 나면 자동으로 방송 여는 앱</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--sub:#5f6368;--bg:#fbfbfa;--card:#fff;--line:#e3e3e0;--accent:#c62828}
+@media (prefers-color-scheme:dark){:root{--fg:#ececec;--sub:#a0a0a0;--bg:#141414;--card:#1d1d1d;--line:#333;--accent:#ef5350}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic UI","Malgun Gothic",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}
+.brand img{width:32px;height:32px}
+nav a,.langs a{color:var(--sub);text-decoration:none;margin-right:14px;font-size:14px}
+nav a:hover,.langs a:hover{color:var(--fg)}
+.langs a.on{color:var(--fg);font-weight:600}
+h1{font-size:26px;line-height:1.4;margin:28px 0 8px}
+h2{font-size:18px;margin:32px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.notice{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;margin:20px 0;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0}
+a{color:inherit}
+footer{color:var(--sub);font-size:13px;padding-top:28px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><a class="brand" href="index-ko.html"><img src="icon.png" alt="">지진 나면 자동으로 방송 여는 앱</a>
+<div class="langs"><a href="privacy.html" class="" hreflang="ja">日本語</a> <a href="privacy-en.html" class="" hreflang="en">English</a> <a href="privacy-ko.html" class="on" hreflang="ko">한국어</a></div></div>
+<nav><a href="index-ko.html">홈</a><a href="privacy-ko.html">개인정보 처리방침</a><a href="terms-ko.html">이용약관</a></nav>
+</header>
+<main>
+<h1>개인정보 처리방침</h1>
+<p>지진 나면 자동으로 방송 여는 앱(부속 확장 프로그램을 포함하며, 이하 &#x27;본 소프트웨어&#x27;라 합니다)의 작성자(이하 &#x27;작성자&#x27;라 합니다)는 본 소프트웨어에서의 이용자 정보 취급에 대해 다음과 같이 정합니다.</p>
+<h2>1. 작성자가 수집하는 정보</h2>
+<p>작성자는 본 소프트웨어를 통해 이용자의 개인정보나 그 밖의 정보를 수집하지 않습니다. 본 소프트웨어에는 이용 상황을 작성자에게 전송하는 기능이 없습니다.
+다만 이용자가 문의(판매 사이트의 메시지 기능 등)를 한 경우, 작성자는 그 내용과 이용자가 스스로 보낸 정보(기록·설정·화면 이미지 등. 컴퓨터 이름, 폴더 위치, API 키 등이 포함될 수 있습니다)를 받습니다. 작성자는 이를 문의에 대한 답변과 결함 조사에만 이용하며, 답변이 끝나 필요가 없어진 시점에 신속히 삭제합니다. API 키는 보내지 마십시오(기록이나 설정을 보내기 전에 해당 부분을 지워 주십시오).</p>
+<h2>2. 이용자의 컴퓨터에 저장하는 정보</h2>
+<p>본 소프트웨어는 동작에 필요한 다음 정보를 이용자의 컴퓨터 내(%APPDATA%\Yuretara. Microsoft Store 버전은 %LOCALAPPDATA%\Packages 안의 본 소프트웨어 폴더)에만 저장합니다.
+・설정(열 페이지의 URL과 이름, 재해별 설정, 지역, 브라우저 위치, YouTube API 키 등)
+・기록(수신한 재해 등의 정보, 페이지를 열었거나 열지 않은 이유, 연 페이지를 닫은 기록 등)
+이 정보는 위 폴더를 삭제하여 지울 수 있습니다(Microsoft Store 버전은 제거하면 지워집니다).</p>
+<h2>3. 본 소프트웨어의 통신 대상</h2>
+<p>본 소프트웨어는 다음 대상과만 통신하며, 각 서비스 이용에 필요한 정보만 전송합니다. 통신 시에는 IP 주소 등 통신에 필요한 정보가 각 통신 대상에 전달됩니다.
+・P2P 지진 정보(api.p2pquake.net) … 지진·긴급 지진 속보·쓰나미 정보 수신
+・일본 기상청(www.data.jma.go.jp) … 경보·분화·임시 정보 등 수신
+・EMSC(www.seismicportal.eu) … 국외 지진 속보 수신(알림이 켜져 있을 때만)
+・이용자가 등록한 페이지(YouTube 제외) … 페이지 제목 가져오기 및 열 수 있는 상태인지 점검(시작 시와 그 후 하루 1회)
+・YouTube Data API(www.googleapis.com) 및 YouTube RSS 피드 … YouTube API 키를 설정한 경우에만. 채널 이름 가져오기, 방송 여부 확인, 채널 검색, 등록한 페이지를 열 수 있는 상태인지 점검(시작 시와 그 후 하루 1회)에 사용하며, 이용자가 설정한 API 키를 Google에 전송합니다
+・작성자가 준비하는 업데이트 정보 배포처(konnichihakonbanha651-ai.github.io. GitHub, Inc.의 서비스 &#x27;GitHub Pages&#x27;를 이용) … 새 버전 유무 확인(설정에서 켠 경우에만. 시작 시와 그 후 하루 1회). 버전 번호 등을 받을 뿐이며 이용자 정보는 전송하지 않습니다
+・브라우저 … 페이지를 열기 위해(연 후의 통신은 브라우저와 해당 페이지 사이에서 이루어집니다)</p>
+<h2>4. 확장 프로그램</h2>
+<p>부속 확장 프로그램은 본 소프트웨어가 연 페이지(URL 끝에 &#x27;#yure=1&#x27;이 붙은 페이지)와 그 탭에서만 동작합니다. 확장 프로그램의 통신 대상은 같은 컴퓨터에서 실행 중인 본 소프트웨어뿐입니다. 본 소프트웨어가 연 탭의 번호·URL·마지막 조작 시각을 브라우저 안에 일시적으로 저장하며, 브라우저를 다시 시작하면 삭제합니다. 열람 기록 등을 수집하거나 외부로 전송하지 않습니다.</p>
+<h2>5. 제3자 제공</h2>
+<p>작성자는 이용자 정보를 수집하지 않으므로 제3자에게 제공하지도 않습니다.</p>
+<h2>6. 외부 서비스</h2>
+<p>본 소프트웨어가 연 페이지(YouTube 등) 및 본 소프트웨어의 통신 대상에서의 정보 취급은 각 서비스의 약관·개인정보 처리방침에 따릅니다. 작성자는 이들 서비스에서의 정보 취급에 대해 일절 책임을 지지 않습니다.</p>
+<h2>7. API 키와 YouTube API 서비스</h2>
+<p>이용자가 설정한 YouTube API 키는 이용자 컴퓨터 내 설정 파일에만 저장되며, YouTube Data API를 이용할 때에만 Google에 전송됩니다. 작성자에게 전송되지 않습니다. API 키의 관리(제3자에게 알려지지 않도록 하는 것, 필요 없어졌을 때 무효화하는 것을 포함합니다)는 이용자의 책임으로 해 주세요.
+본 소프트웨어는 YouTube API 서비스를 이용합니다. YouTube API 서비스를 이용하는 기능의 이용에는 YouTube 이용약관(<a href="https://www.youtube.com/t/terms" rel="noopener">https://www.youtube.com/t/terms</a>)이 적용됩니다. Google의 정보 취급에 대해서는 Google 개인정보처리방침(<a href="https://www.google.com/policies/privacy" rel="noopener">https://www.google.com/policies/privacy</a>)을 확인해 주세요.</p>
+<h2>8. 면책</h2>
+<p>이용자 컴퓨터에 저장된 정보의 유출, 소실, 변조 그 밖의 사고(컴퓨터 바이러스, 제3자의 부정 접근, 이용자 컴퓨터의 고장 등에 의한 것을 포함합니다)에 대해 작성자는 작성자의 고의 또는 중대한 과실에 의한 경우를 제외하고 책임을 지지 않습니다.</p>
+<h2>9. 개정</h2>
+<p>작성자는 필요에 따라 본 방침을 개정할 수 있습니다. 개정 후의 방침은 본 소프트웨어 또는 본 소프트웨어의 설명(README)에 게재한 시점부터 효력이 발생합니다.</p>
+<h2>10. 언어</h2>
+<p>본 방침은 일본어판을 정본으로 합니다. 다른 언어로 된 번역은 참고용이며, 일본어판과 번역판 사이에 차이가 있는 경우 일본어판이 우선합니다.</p>
+<p>제정일: 2026년 11월 29일
+최종 개정일: 2026년 12월 7일</p>
+</main>
+<footer>지진 나면 자동으로 방송 여는 앱 0.1.0</footer>
+</body>
+</html>

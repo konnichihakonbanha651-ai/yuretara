@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy | Earthquake Live Auto-Opener</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--sub:#5f6368;--bg:#fbfbfa;--card:#fff;--line:#e3e3e0;--accent:#c62828}
+@media (prefers-color-scheme:dark){:root{--fg:#ececec;--sub:#a0a0a0;--bg:#141414;--card:#1d1d1d;--line:#333;--accent:#ef5350}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic UI","Malgun Gothic",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}
+.brand img{width:32px;height:32px}
+nav a,.langs a{color:var(--sub);text-decoration:none;margin-right:14px;font-size:14px}
+nav a:hover,.langs a:hover{color:var(--fg)}
+.langs a.on{color:var(--fg);font-weight:600}
+h1{font-size:26px;line-height:1.4;margin:28px 0 8px}
+h2{font-size:18px;margin:32px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.notice{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;margin:20px 0;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0}
+a{color:inherit}
+footer{color:var(--sub);font-size:13px;padding-top:28px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><a class="brand" href="index-en.html"><img src="icon.png" alt="">Earthquake Live Auto-Opener</a>
+<div class="langs"><a href="privacy.html" class="" hreflang="ja">日本語</a> <a href="privacy-en.html" class="on" hreflang="en">English</a> <a href="privacy-ko.html" class="" hreflang="ko">한국어</a></div></div>
+<nav><a href="index-en.html">Home</a><a href="privacy-en.html">Privacy Policy</a><a href="terms-en.html">Terms of Use</a></nav>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p>The author (the &quot;Author&quot;) of Earthquake Live Auto-Opener (including the bundled extension; the &quot;Software&quot;) sets out how user information is handled in the Software as follows.</p>
+<h2>1. Information collected by the Author</h2>
+<p>The Author does not collect personal information or any other information from users through the Software. The Software has no function that sends usage data to the Author.
+However, when a user makes an inquiry (such as through the messaging function of the sales site), the Author receives its content and any information the user chooses to send (logs, settings, screenshots, etc., which may include the computer name, folder locations, API keys, etc.). The Author uses this only to answer the inquiry and investigate problems, and deletes it promptly once it is no longer needed after the reply is complete. Please do not send your API key (remove the relevant parts before sending logs or settings).</p>
+<h2>2. Information stored on the user&#x27;s computer</h2>
+<p>The Software stores the following information required for operation only on the user&#x27;s computer (%APPDATA%\Yuretara; for the Microsoft Store version, the Software&#x27;s folder in %LOCALAPPDATA%\Packages).
+・Settings (URLs and names of pages to open, settings for each disaster, regions, browser location, YouTube API key, etc.)
+・Log (received disaster information, reasons why pages were or were not opened, records of opened pages being closed, etc.)
+This information can be erased by deleting the folder above (for the Microsoft Store version, it is erased when the Software is uninstalled).</p>
+<h2>3. Communication destinations of the Software</h2>
+<p>The Software communicates only with the following destinations, and sends only information required to use each service. When communicating, information required for communication, such as the IP address, is conveyed to each destination.
+・P2P Earthquake Information (api.p2pquake.net) … receiving earthquake, Earthquake Early Warning and tsunami information
+・Japan Meteorological Agency (www.data.jma.go.jp) … receiving warnings, eruption and extra information, etc.
+・EMSC (www.seismicportal.eu) … receiving flash reports of earthquakes outside Japan (only when notifications are enabled)
+・Pages registered by the user (excluding YouTube) … getting page titles and checking whether they can be opened (at startup and once a day thereafter)
+・YouTube Data API (www.googleapis.com) and YouTube RSS feeds … only when a YouTube API key is set. Used to get channel names, check live status, search channels and check whether registered pages can be opened (at startup and once a day thereafter); the API key set by the user is sent to Google
+・Update information provided by the Author (konnichihakonbanha651-ai.github.io, using GitHub Pages, a service of GitHub, Inc.) … checking whether a new version is available (only when enabled in the settings; at startup and once a day thereafter). Only the version number and similar information are received; no user information is sent
+・Browser … opening pages (communication after opening takes place between the browser and the page)</p>
+<h2>4. Extension</h2>
+<p>The bundled extension works only on pages opened by the Software (those whose URL ends with &quot;#yure=1&quot;) and their tabs. The extension communicates only with the Software running on the same computer. It temporarily stores, in the browser, the tab numbers, URLs and last activity times of tabs opened by the Software, and erases them when the browser is restarted. It does not collect browsing history or send it to any external party.</p>
+<h2>5. Provision to third parties</h2>
+<p>Since the Author does not collect user information, it is not provided to third parties.</p>
+<h2>6. External services</h2>
+<p>Information handling on pages opened by the Software (such as YouTube) and at the Software&#x27;s communication destinations is governed by the terms and privacy policies of the respective services. The Author accepts no responsibility whatsoever for information handling by these services.</p>
+<h2>7. API key and YouTube API Services</h2>
+<p>The YouTube API key set by the user is stored only in the settings file on the user&#x27;s computer and is sent to Google only when the YouTube Data API is used. It is never sent to the Author. Users are responsible for managing their API key (including keeping it from third parties and disabling it when no longer needed).
+The Software uses YouTube API Services. Use of the features that use YouTube API Services is subject to the YouTube Terms of Service (<a href="https://www.youtube.com/t/terms" rel="noopener">https://www.youtube.com/t/terms</a>). For how Google handles information, see the Google Privacy Policy (<a href="https://www.google.com/policies/privacy" rel="noopener">https://www.google.com/policies/privacy</a>).</p>
+<h2>8. Disclaimer</h2>
+<p>The Author accepts no responsibility for leakage, loss, alteration or other incidents involving information stored on the user&#x27;s computer (including those caused by computer viruses, unauthorized access by third parties, or failure of the user&#x27;s computer), except in cases of the Author&#x27;s willful misconduct or gross negligence.</p>
+<h2>9. Revisions</h2>
+<p>The Author may revise this Policy as necessary. The revised Policy takes effect when it is published in the Software or its documentation (README).</p>
+<h2>10. Language</h2>
+<p>The Japanese version of this Policy is the official version. Translations into other languages are provided for reference only; in the event of any discrepancy between the Japanese version and a translation, the Japanese version prevails.</p>
+<p>Established: November 29, 2026
+Last revised: December 7, 2026</p>
+</main>
+<footer>Earthquake Live Auto-Opener 0.1.0</footer>
+</body>
+</html>

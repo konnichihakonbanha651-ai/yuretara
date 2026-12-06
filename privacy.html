@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー | 地震来たら自動で配信開くやつ</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--sub:#5f6368;--bg:#fbfbfa;--card:#fff;--line:#e3e3e0;--accent:#c62828}
+@media (prefers-color-scheme:dark){:root{--fg:#ececec;--sub:#a0a0a0;--bg:#141414;--card:#1d1d1d;--line:#333;--accent:#ef5350}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic UI","Malgun Gothic",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}
+.brand img{width:32px;height:32px}
+nav a,.langs a{color:var(--sub);text-decoration:none;margin-right:14px;font-size:14px}
+nav a:hover,.langs a:hover{color:var(--fg)}
+.langs a.on{color:var(--fg);font-weight:600}
+h1{font-size:26px;line-height:1.4;margin:28px 0 8px}
+h2{font-size:18px;margin:32px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.notice{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;margin:20px 0;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0}
+a{color:inherit}
+footer{color:var(--sub);font-size:13px;padding-top:28px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><a class="brand" href="index.html"><img src="icon.png" alt="">地震来たら自動で配信開くやつ</a>
+<div class="langs"><a href="privacy.html" class="on" hreflang="ja">日本語</a> <a href="privacy-en.html" class="" hreflang="en">English</a> <a href="privacy-ko.html" class="" hreflang="ko">한국어</a></div></div>
+<nav><a href="index.html">トップ</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
+</header>
+<main>
+<h1>プライバシーポリシー</h1>
+<p>地震来たら自動で配信開くやつ（付属の拡張機能を含みます。以下「本ソフトウェア」といいます）の作者（以下「作者」といいます）は、本ソフトウェアにおける利用者の情報の取扱いについて、以下のとおり定めます。</p>
+<h2>1. 作者が取得する情報</h2>
+<p>作者は、本ソフトウェアを通じて、利用者の個人情報その他の情報を取得しません。本ソフトウェアには、利用状況を作者に送信する機能はありません。
+ただし、利用者が問い合わせ（販売サイトのメッセージ機能等）をした場合、作者は、その内容と、利用者が自ら送付した情報（記録・設定・画面の画像等。パソコンの名前、フォルダの場所、APIキー等が含まれる場合があります）を受け取ります。作者は、これらを問い合わせへの回答と不具合の調査のためにのみ利用し、回答の完了後、不要になった時点で速やかに削除します。APIキーは送付しないでください（記録や設定を送る前に、該当する部分を消してください）。</p>
+<h2>2. 利用者のコンピューターに保存する情報</h2>
+<p>本ソフトウェアは、動作に必要な次の情報を、利用者のコンピューター内（%APPDATA%\Yuretara。Microsoft Store 版は %LOCALAPPDATA%\Packages 内の本ソフトウェアのフォルダ）にのみ保存します。
+・設定（開くページの URL と名前、災害ごとの設定、地域、ブラウザの場所、YouTube の APIキー等）
+・記録（受信した災害等の情報、ページを開いた・開かなかった理由、開いたページを閉じた記録等）
+これらの情報は、上記のフォルダを削除することで消去できます（Microsoft Store 版は、アンインストールすると消去されます）。</p>
+<h2>3. 本ソフトウェアの通信先</h2>
+<p>本ソフトウェアは、次の通信先とのみ通信します。送信するのは、各サービスの利用に必要な情報のみです。なお、通信の際には、IP アドレス等の通信に必要な情報が各通信先に伝わります。
+・P2P地震情報（api.p2pquake.net）… 地震・緊急地震速報・津波の情報の受信
+・気象庁（www.data.jma.go.jp）… 警報・噴火・臨時情報等の受信
+・EMSC（www.seismicportal.eu）… 国外の地震の速報の受信（通知が有効な場合のみ）
+・利用者が登録したページ（YouTube を除きます）… ページの題名の取得、および開ける状態かの点検（起動時と、その後1日に1回）
+・YouTube Data API（www.googleapis.com）および YouTube の RSS フィード … YouTube の APIキーを設定した場合のみ。チャンネル名の取得、配信状況の確認、チャンネルの検索、および登録したページが開ける状態かの点検（起動時と、その後1日に1回）に使用し、利用者が設定した APIキーを Google に送信します
+・作者が用意する更新情報の配信先（konnichihakonbanha651-ai.github.io。GitHub, Inc. のサービス「GitHub Pages」を利用）… 新しい版の有無の確認（設定で有効な場合のみ。起動時と、その後1日に1回）。版の番号等を受け取るのみで、利用者の情報を送信することはありません
+・ブラウザ … ページを開くため（開いた後の通信は、ブラウザと当該ページとの間で行われます）</p>
+<h2>4. 拡張機能</h2>
+<p>付属の拡張機能は、本ソフトウェアが開いたページ（アドレスの末尾に「#yure=1」が付いたもの）と、そのタブにおいてのみ動作します。拡張機能の通信先は、同じコンピューター上で動作する本ソフトウェアのみです。本ソフトウェアが開いたタブの番号・アドレス・最後に操作した時刻を、ブラウザの中に一時的に保存し、ブラウザを起動し直すと消去します。閲覧履歴等を収集し、または外部に送信することはありません。</p>
+<h2>5. 第三者への提供</h2>
+<p>作者は、利用者の情報を取得しないため、第三者に提供することもありません。</p>
+<h2>6. 外部のサービス</h2>
+<p>本ソフトウェアが開いたページ（YouTube など）、および本ソフトウェアの通信先での情報の取扱いは、それぞれのサービスの規約・プライバシーポリシーに従います。作者は、これらのサービスにおける情報の取扱いについて、一切責任を負いません。</p>
+<h2>7. APIキーと YouTube API サービス</h2>
+<p>利用者が設定した YouTube の APIキーは、利用者のコンピューターの中の設定ファイルにだけ保存し、YouTube Data API を利用するときにだけ Google に送信します。作者に送信することはありません。APIキーの管理（第三者に知られないようにすること、不要になったときに無効にすることを含みます）は、利用者の責任で行ってください。
+本ソフトウェアは YouTube API サービスを利用しています。YouTube API サービスを利用する機能の利用には、YouTube の利用規約（<a href="https://www.youtube.com/t/terms" rel="noopener">https://www.youtube.com/t/terms</a>）が適用されます。Google による情報の取扱いについては、Google のプライバシーポリシー（<a href="https://www.google.com/policies/privacy" rel="noopener">https://www.google.com/policies/privacy</a>）をご確認ください。</p>
+<h2>8. 免責</h2>
+<p>利用者のコンピューターに保存された情報の漏えい、消失、改ざんその他の事故（コンピューターウイルス、第三者による不正なアクセス、利用者のコンピューターの故障等によるものを含みます）について、作者は、作者の故意または重大な過失による場合を除き、責任を負いません。</p>
+<h2>9. 改定</h2>
+<p>作者は、必要に応じて本ポリシーを改定することがあります。改定後の本ポリシーは、本ソフトウェアまたは本ソフトウェアの説明（README）に掲載した時点から効力を生じます。</p>
+<h2>10. 言語</h2>
+<p>本ポリシーは日本語を正文とします。他の言語による翻訳は参考のためのものであり、日本語版と翻訳版との間に相違がある場合は、日本語版が優先します。</p>
+<p>制定日: 2026年11月29日
+最終改定日: 2026年12月7日</p>
+</main>
+<footer>地震来たら自動で配信開くやつ 0.1.0</footer>
+</body>
+</html>
