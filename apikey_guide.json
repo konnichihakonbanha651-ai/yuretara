@@ -1,0 +1,66 @@
+{
+ "format": 1,
+ "updated": "2026-12-10",
+ "steps": {
+  "ja": [
+   {
+    "title": "プロジェクトの作成",
+    "body": "Google Cloud を開き、Google アカウントでログインします（初回は利用規約への同意が必要です）。\n\n「新しいプロジェクト」でプロジェクト名を入力し、「作成」を押します。名前は任意です（例: yuretara）。「場所」は「組織なし」のままにします。\n\n作成後、画面左上のプロジェクト名が作成したものになっていることを確認してください。",
+    "url": "https://console.cloud.google.com/projectcreate",
+    "button": "Google Cloud を開く"
+   },
+   {
+    "title": "YouTube Data API v3 を有効にする",
+    "body": "青い「有効にする」を押します。\n\n画面左上のプロジェクト名が、手順1で作成したものになっていることを確認してください。",
+    "url": "https://console.cloud.google.com/apis/library/youtube.googleapis.com",
+    "button": "ページを開く"
+   },
+   {
+    "title": "APIキーを作る",
+    "body": "「＋ 認証情報を作成」→「API キー」を押します。\n\n表示される設定画面で\n・API の制限: 「YouTube Data API v3」のみにチェック\n・アプリケーションの制限: 「なし」のまま\n・「サービス アカウントを通じて API 呼び出しを認証する」のチェックは付けないままにします（「サービス アカウントが必要です…」の表示は無視して構いません）\n\n「作成」を押すと「AIza」で始まるキーが表示されます。キーをコピーすると、自動で次の手順に進みます。",
+    "url": "https://console.cloud.google.com/apis/credentials",
+    "button": "ページを開く"
+   }
+  ],
+  "en": [
+   {
+    "title": "Create a project",
+    "body": "Open Google Cloud and sign in with your Google account (you need to accept the terms of service the first time).\n\nClick \"New Project\", enter a project name and click \"Create\". Any name is fine (e.g. yuretara). Leave \"Location\" as \"No organization\".\n\nAfterwards, make sure the project name at the top left of the screen is the one you created.",
+    "url": "https://console.cloud.google.com/projectcreate",
+    "button": "Open Google Cloud"
+   },
+   {
+    "title": "Enable YouTube Data API v3",
+    "body": "Click the blue \"Enable\" button.\n\nMake sure the project name at the top left of the screen is the one you created in step 1.",
+    "url": "https://console.cloud.google.com/apis/library/youtube.googleapis.com",
+    "button": "Open page"
+   },
+   {
+    "title": "Create an API key",
+    "body": "Click \"+ Create credentials\" → \"API key\".\n\nOn the settings screen that appears:\n・API restrictions: check only \"YouTube Data API v3\"\n・Application restrictions: leave as \"None\"\n・Leave \"Authenticate API calls through a service account\" unchecked (you can ignore the \"A service account is required…\" message)\n\nClick \"Create\" and a key starting with \"AIza\" is shown. When you copy the key, the next step starts automatically.",
+    "url": "https://console.cloud.google.com/apis/credentials",
+    "button": "Open page"
+   }
+  ],
+  "ko": [
+   {
+    "title": "프로젝트 만들기",
+    "body": "Google Cloud를 열고 Google 계정으로 로그인합니다(처음에는 서비스 약관 동의가 필요합니다).\n\n'새 프로젝트'에서 프로젝트 이름을 입력하고 '만들기'를 누릅니다. 이름은 자유입니다(예: yuretara). '위치'는 '조직 없음' 그대로 둡니다.\n\n만든 후 화면 왼쪽 위의 프로젝트 이름이 방금 만든 프로젝트인지 확인해 주세요.",
+    "url": "https://console.cloud.google.com/projectcreate",
+    "button": "Google Cloud 열기"
+   },
+   {
+    "title": "YouTube Data API v3 사용 설정",
+    "body": "파란색 '사용'을 누릅니다.\n\n화면 왼쪽 위의 프로젝트 이름이 1단계에서 만든 프로젝트인지 확인해 주세요.",
+    "url": "https://console.cloud.google.com/apis/library/youtube.googleapis.com",
+    "button": "페이지 열기"
+   },
+   {
+    "title": "API 키 만들기",
+    "body": "'+ 사용자 인증 정보 만들기' → 'API 키'를 누릅니다.\n\n표시되는 설정 화면에서:\n・API 제한사항: 'YouTube Data API v3'만 체크\n・애플리케이션 제한사항: '없음' 그대로\n・'서비스 계정을 통해 API 호출 인증' 체크는 하지 않은 채로 둡니다('서비스 계정이 필요합니다…' 표시는 무시해도 됩니다)\n\n'만들기'를 누르면 'AIza'로 시작하는 키가 표시됩니다. 키를 복사하면 자동으로 다음 단계로 넘어갑니다.",
+    "url": "https://console.cloud.google.com/apis/credentials",
+    "button": "페이지 열기"
+   }
+  ]
+ }
+}

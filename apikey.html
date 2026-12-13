@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube の APIキーの取得手順 | 地震が来たら自動で配信開くやつ</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--sub:#5f6368;--bg:#fbfbfa;--card:#fff;--line:#e3e3e0;--accent:#c62828}
+@media (prefers-color-scheme:dark){:root{--fg:#ececec;--sub:#a0a0a0;--bg:#141414;--card:#1d1d1d;--line:#333;--accent:#ef5350}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic UI","Malgun Gothic",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}
+.brand img{width:32px;height:32px}
+nav a,.langs a{color:var(--sub);text-decoration:none;margin-right:14px;font-size:14px}
+nav a:hover,.langs a:hover{color:var(--fg)}
+.langs a.on{color:var(--fg);font-weight:600}
+h1{font-size:26px;line-height:1.4;margin:28px 0 8px}
+h2{font-size:18px;margin:32px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.notice{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;margin:20px 0;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0}
+a{color:inherit}
+footer{color:var(--sub);font-size:13px;padding-top:28px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><a class="brand" href="index.html"><img src="icon.png" alt="">地震が来たら自動で配信開くやつ</a>
+<div class="langs"><a href="apikey.html" class="on" hreflang="ja">日本語</a> <a href="apikey-en.html" class="" hreflang="en">English</a> <a href="apikey-ko.html" class="" hreflang="ko">한국어</a></div></div>
+<nav><a href="index.html">トップ</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
+</header>
+<main>
+<h1>YouTube の APIキーの取得手順</h1>
+<p>本ソフトの「設定を変更…」→「その他」→「キーの取得手順…」と同じ内容です。キーは無料で、支払い情報の登録は不要です。</p>
+<p>2026-12-10 時点の手順です</p>
+<h2>1. プロジェクトの作成</h2>
+<p>Google Cloud を開き、Google アカウントでログインします（初回は利用規約への同意が必要です）。
+
+「新しいプロジェクト」でプロジェクト名を入力し、「作成」を押します。名前は任意です（例: yuretara）。「場所」は「組織なし」のままにします。
+
+作成後、画面左上のプロジェクト名が作成したものになっていることを確認してください。</p>
+<p><a href="https://console.cloud.google.com/projectcreate" rel="noopener">Google Cloud を開く</a></p>
+<h2>2. YouTube Data API v3 を有効にする</h2>
+<p>青い「有効にする」を押します。
+
+画面左上のプロジェクト名が、手順1で作成したものになっていることを確認してください。</p>
+<p><a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" rel="noopener">ページを開く</a></p>
+<h2>3. APIキーを作る</h2>
+<p>「＋ 認証情報を作成」→「API キー」を押します。
+
+表示される設定画面で
+・API の制限: 「YouTube Data API v3」のみにチェック
+・アプリケーションの制限: 「なし」のまま
+・「サービス アカウントを通じて API 呼び出しを認証する」のチェックは付けないままにします（「サービス アカウントが必要です…」の表示は無視して構いません）
+
+「作成」を押すと「AIza」で始まるキーが表示されます。キーをコピーすると、自動で次の手順に進みます。</p>
+<p><a href="https://console.cloud.google.com/apis/credentials" rel="noopener">ページを開く</a></p>
+<h2>4.</h2><p>作成されたキーをコピーし、本ソフトの手順の画面（手順4）に貼り付けて「確認」を押します。</p>
+<div class="notice">Google Cloud の画面の名前がこのページと違う場合は、近い名前のボタンを探してください。分からない場合は、販売ページからお問い合わせください（APIキーそのものは送らないでください）。</div>
+</main>
+<footer>地震が来たら自動で配信開くやつ 0.1.0</footer>
+</body>
+</html>

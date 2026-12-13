@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube API 키 발급 방법 | 지진 나면 자동으로 방송 여는 앱</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--sub:#5f6368;--bg:#fbfbfa;--card:#fff;--line:#e3e3e0;--accent:#c62828}
+@media (prefers-color-scheme:dark){:root{--fg:#ececec;--sub:#a0a0a0;--bg:#141414;--card:#1d1d1d;--line:#333;--accent:#ef5350}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Yu Gothic UI","Malgun Gothic",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}
+.brand img{width:32px;height:32px}
+nav a,.langs a{color:var(--sub);text-decoration:none;margin-right:14px;font-size:14px}
+nav a:hover,.langs a:hover{color:var(--fg)}
+.langs a.on{color:var(--fg);font-weight:600}
+h1{font-size:26px;line-height:1.4;margin:28px 0 8px}
+h2{font-size:18px;margin:32px 0 6px;padding-top:12px;border-top:1px solid var(--line)}
+p{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.notice{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;margin:20px 0;border-radius:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0}
+a{color:inherit}
+footer{color:var(--sub);font-size:13px;padding-top:28px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><a class="brand" href="index-ko.html"><img src="icon.png" alt="">지진 나면 자동으로 방송 여는 앱</a>
+<div class="langs"><a href="apikey.html" class="" hreflang="ja">日本語</a> <a href="apikey-en.html" class="" hreflang="en">English</a> <a href="apikey-ko.html" class="on" hreflang="ko">한국어</a></div></div>
+<nav><a href="index-ko.html">홈</a><a href="privacy-ko.html">개인정보 처리방침</a><a href="terms-ko.html">이용약관</a></nav>
+</header>
+<main>
+<h1>YouTube API 키 발급 방법</h1>
+<p>본 소프트웨어의 &#x27;설정 변경…&#x27; → &#x27;기타&#x27; → &#x27;키 발급 방법…&#x27;과 같은 내용입니다. 키는 무료이며 결제 정보 등록은 필요 없습니다.</p>
+<p>2026-12-10 기준 절차입니다</p>
+<h2>1. 프로젝트 만들기</h2>
+<p>Google Cloud를 열고 Google 계정으로 로그인합니다(처음에는 서비스 약관 동의가 필요합니다).
+
+&#x27;새 프로젝트&#x27;에서 프로젝트 이름을 입력하고 &#x27;만들기&#x27;를 누릅니다. 이름은 자유입니다(예: yuretara). &#x27;위치&#x27;는 &#x27;조직 없음&#x27; 그대로 둡니다.
+
+만든 후 화면 왼쪽 위의 프로젝트 이름이 방금 만든 프로젝트인지 확인해 주세요.</p>
+<p><a href="https://console.cloud.google.com/projectcreate" rel="noopener">Google Cloud 열기</a></p>
+<h2>2. YouTube Data API v3 사용 설정</h2>
+<p>파란색 &#x27;사용&#x27;을 누릅니다.
+
+화면 왼쪽 위의 프로젝트 이름이 1단계에서 만든 프로젝트인지 확인해 주세요.</p>
+<p><a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" rel="noopener">페이지 열기</a></p>
+<h2>3. API 키 만들기</h2>
+<p>&#x27;+ 사용자 인증 정보 만들기&#x27; → &#x27;API 키&#x27;를 누릅니다.
+
+표시되는 설정 화면에서:
+・API 제한사항: &#x27;YouTube Data API v3&#x27;만 체크
+・애플리케이션 제한사항: &#x27;없음&#x27; 그대로
+・&#x27;서비스 계정을 통해 API 호출 인증&#x27; 체크는 하지 않은 채로 둡니다(&#x27;서비스 계정이 필요합니다…&#x27; 표시는 무시해도 됩니다)
+
+&#x27;만들기&#x27;를 누르면 &#x27;AIza&#x27;로 시작하는 키가 표시됩니다. 키를 복사하면 자동으로 다음 단계로 넘어갑니다.</p>
+<p><a href="https://console.cloud.google.com/apis/credentials" rel="noopener">페이지 열기</a></p>
+<h2>4.</h2><p>만들어진 키를 복사해 본 소프트웨어의 안내 화면(4단계)에 붙여 넣고 &#x27;확인&#x27;을 누릅니다.</p>
+<div class="notice">Google Cloud 화면의 이름이 이 페이지와 다르면 비슷한 이름의 버튼을 찾아 주세요. 모르겠으면 판매 페이지로 문의해 주세요(API 키 자체는 보내지 마세요).</div>
+</main>
+<footer>지진 나면 자동으로 방송 여는 앱 0.1.0</footer>
+</body>
+</html>
